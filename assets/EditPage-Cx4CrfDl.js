@@ -1,0 +1,1 @@
+import{L as e}from"./index-QbC-SlOB.js";import{t}from"./EditorPage-BDhV67EN.js";function n(){return e(t,{mode:`edit`})}export{n as default};
