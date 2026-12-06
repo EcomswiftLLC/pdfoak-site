@@ -1,0 +1,1 @@
+import{L as e}from"./index-Bk4gPgmR.js";import{t}from"./EditorPage-BhtXvNvL.js";function n(){return e(t,{mode:`sign`})}export{n as default};
