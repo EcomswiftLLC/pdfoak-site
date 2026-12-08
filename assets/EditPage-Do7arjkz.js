@@ -1,0 +1,1 @@
+import{L as e}from"./index-D8p01PQE.js";import{t}from"./EditorPage-DXisq71h.js";function n(){return e(t,{mode:`edit`})}export{n as default};
